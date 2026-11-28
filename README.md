@@ -1,9 +1,9 @@
 # In-Person Election System: Technical Specification
 
 **Status:** Architecture and implementation requirements draft  
-**Audience:** Developers, architects, election committee, security reviewers and auditors  
+**Audience:** Developers, architects, security reviewers and auditors  
 **Scope:** In-person internal elections; version 1  
-**Source:** Updated English technical specification and Czech project-approval brief, supplied 28 November 2026.
+**Source:** Updated technical specification and Czech project-approval brief, supplied 28 November 2026.
 
 This document translates the agreed design into requirements for implementation and review. Requirements labelled **MUST** are release criteria, not claims about a completed system. Open decisions and assumptions are explicitly identified. It is not a cryptographic protocol or legal opinion.
 
